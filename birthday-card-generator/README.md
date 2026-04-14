@@ -1,6 +1,6 @@
 # Birthday Card Generator
 
-**Birthday Card Generator** is an AI-powered application that generates custom birthday cards with images and personalized messages using Vercel Workflow and AI Gateway.
+**Birthday Card Generator** is an AI-powered application that generates custom birthday cards with images and personalized messages using Vercel Workflow and AI Gateway. 
 
 ## ✨ Features
 
